@@ -10,14 +10,14 @@
     "cv:pdf": "sh scripts/cv-pdf.sh"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/albert-sans": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1"
   }
